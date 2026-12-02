@@ -61,7 +61,7 @@ export const TARJETAS = [
   { id: 'bluejr', name: 'Blue-Jr', shot: ['bluejr-inicio-claro.webp', 'bluejr-inicio-oscuro.webp'], chips: [['SOC', 'acc']], slug: 'heindall92/Blue-Jr',
     desc: 'Una semana de turnos de nivel 1 en el SOC de una empresa ficticia: alertas con registros de Windows, cortafuegos, proxy o EDR mezclados con ruido, corrección al cerrar cada ticket e historial exportable.',
     dato: ['radar', '40 alertas · 5 turnos · MITRE ATT&CK'] },
-  { id: 'riskmanager', name: 'RiskManager-Jr', shot: ['riskmanager-jr-inicio-claro.webp', 'riskmanager-jr-inicio-oscuro.webp'], chips: [['Auditoría de IA', 'acc']], slug: 'riskmanager-jr.vercel.app · código privado',
+  { id: 'riskmanager', name: 'RiskManager-Jr', shot: ['riskmanager-jr-inicio-claro.webp', 'riskmanager-jr-inicio-oscuro.webp'], chips: [['Auditoría de IA', 'acc']], slug: 'heindall92/RiskManager-Jr',
     desc: 'Auditas a Brisa, el asistente de IA de una agencia de viajes ficticia, y el CRM en la nube al que se conecta: alcance, pruebas de inyección y fugas, evidencias selladas, hallazgos, reprueba e informe.',
     dato: ['bot', '14 ejercicios · OWASP LLM · RIA · ISO/IEC 42001'] },
   { id: 'whitefox', name: 'WhiteFox', shot: ['whitefox-inicio-claro.webp', 'whitefox-inicio-oscuro.webp'], chips: [['Vulnerabilidades', 'acc']], slug: 'heindall92/WhiteFox',
