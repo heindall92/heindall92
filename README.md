@@ -113,6 +113,7 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <a href="https://riskmanager-jr.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/riskmanager-dark.webp"><img src="assets/tarjetas/riskmanager-light.webp" width="100%" alt="RiskManager-Jr: Auditas a Brisa, el asistente de IA de una agencia de viajes ficticia, y el CRM en la nube al que se conecta: alcance, pruebas de inyección y fugas, evidencias selladas, hallazgos, reprueba e informe. 14 ejercicios · OWASP LLM · RIA · ISO/IEC 42001."></picture></a>
 <p>
 <a href="https://riskmanager-jr.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: RiskManager-Jr"></picture></a>
+<a href="https://github.com/heindall92/RiskManager-Jr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: RiskManager-Jr"></picture></a>
 </p>
 </td>
 <td width="50%" valign="top">
@@ -154,7 +155,7 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 - Reproducen el trabajo real de un pentester, un analista SOC o un auditor GRC, con empresas y redes ficticias.
 - Funcionan en el navegador, sin servidor ni cuenta, y nada sale de tu equipo.
 - Astrolabio sirve para preparar la entrevista de esos mismos puestos.
-- RiskManager-Jr no tiene el código publicado, así que enlaza solo a la demo.
+- El código de RiskManager-Jr es público, pero con todos los derechos reservados: se puede leer y probar, no reutilizar.
 
 </td>
 </tr>
