@@ -35,6 +35,13 @@ Lo que he construido, listo para probar. Las que tienen demo funcionan en el nav
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/megalodon-dark.webp"><img src="assets/tarjetas/megalodon-light.webp" width="100%" alt="Megalodon: Laboratorio de Wireshark en el navegador: capturas sintéticas de un pentest de laboratorio, filtros que se validan mientras escribes y retos desde el saludo TCP hasta la inyección SQL, Kerberos y la caza en el SOC. 8 módulos · 58 retos · 578 paquetes exportables a .pcapng."></picture></a>
+<p>
+<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Megalodon"></picture></a>
+<a href="https://github.com/heindall92/megalodon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Megalodon"></picture></a>
+</p>
+</td>
+<td width="50%" valign="top">
 <a href="https://heindall92.github.io/rosetta_multinorma/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/rosetta-dark.webp"><img src="assets/tarjetas/rosetta-light.webp" width="100%" alt="Rosetta Multinorma: Mapa de cumplimiento multinorma en español. Cada requisito apunta al control unificado que lo cubre, mide el cumplimiento por norma y ordena lo que falta por implantar. 594 requisitos de 16 normas y leyes sobre 152 controles."></picture></a>
 <p>
 <a href="https://heindall92.github.io/rosetta_multinorma/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Rosetta Multinorma"></picture></a>
@@ -42,6 +49,8 @@ Lo que he construido, listo para probar. Las que tienen demo funcionan en el nav
 <a href="https://yoandyramirez.com/proyectos/rosetta-multinorma/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/ficha-dark.svg"><img src="assets/botones/ficha-light.svg" height="36" alt="Ficha: Rosetta Multinorma"></picture></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://heindall92.github.io/ctem-nexus/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/ctem-dark.webp"><img src="assets/tarjetas/ctem-light.webp" width="100%" alt="CTEM-Nexus: Gestión continua de la exposición. Prioriza vulnerabilidades por explotación real (EPSS, CISA KEV), dibuja las rutas de ataque hasta los activos críticos y genera el plan de remediación. 11 importadores · 50.000 hallazgos fluidos en el navegador."></picture></a>
 <p>
@@ -50,8 +59,6 @@ Lo que he construido, listo para probar. Las que tienen demo funcionan en el nav
 <a href="https://yoandyramirez.com/proyectos/ctem-nexus/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/ficha-dark.svg"><img src="assets/botones/ficha-light.svg" height="36" alt="Ficha: CTEM-Nexus"></picture></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://yoandyramirez.com/proyectos/valhalla-soc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/valhalla-dark.webp"><img src="assets/tarjetas/valhalla-light.webp" width="100%" alt="Valhalla SOC: Centro de operaciones de seguridad de laboratorio: honeypot Cowrie, SIEM Wazuh y una interfaz propia de triaje con IA 100 % local (Ollama) y runbooks alineados con NIST. Proyecto final del Máster · Matrícula de Honor."></picture></a>
 <p>
@@ -59,6 +66,8 @@ Lo que he construido, listo para probar. Las que tienen demo funcionan en el nav
 <a href="https://github.com/heindall92/Proyecto-Master-Ciberseguridad-Evolve-Yoandy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Valhalla SOC"></picture></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://heindall92.github.io/argos-grc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/argos-dark.webp"><img src="assets/tarjetas/argos-light.webp" width="100%" alt="ARGOS: Laboratorio de práctica GRC al estilo de una máquina de hacking: casos con evidencias, flags, simulacros con reloj y repaso espaciado, con la fuente citada en cada corrección. 190 preguntas · 15 máquinas · 13 simulacros."></picture></a>
 <p>
@@ -67,21 +76,11 @@ Lo que he construido, listo para probar. Las que tienen demo funcionan en el nav
 <a href="https://yoandyramirez.com/proyectos/argos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/ficha-dark.svg"><img src="assets/botones/ficha-light.svg" height="36" alt="Ficha: ARGOS"></picture></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://yoandyramirez.com/proyectos/dark-spear/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/darkspear-dark.webp"><img src="assets/tarjetas/darkspear-light.webp" width="100%" alt="dark_spear: Plataforma de auditoría autorizada por fases PTES, con el alcance bloqueado en el servidor, aprobación humana en las acciones peligrosas e informes con evidencia hasheada. CVSS · CWE · MITRE ATT&amp;CK."></picture></a>
 <p>
 <a href="https://yoandyramirez.com/proyectos/dark-spear/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/ficha-dark.svg"><img src="assets/botones/ficha-light.svg" height="36" alt="Ficha: dark_spear"></picture></a>
 <a href="https://github.com/heindall92/dark_spear"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: dark_spear"></picture></a>
-</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://heindall92.github.io/atlas-grc/app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/atlas-dark.webp"><img src="assets/tarjetas/atlas-light.webp" width="100%" alt="Atlas GRC: Aprende la ISO/IEC 27001 desde cero con lecciones cortas, jefes por bloque y la empresa ficticia Albatrel, cuyo SGSI construyes paso a paso. 29 unidades · 93 controles · 280 preguntas."></picture></a>
-<p>
-<a href="https://heindall92.github.io/atlas-grc/app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Atlas GRC"></picture></a>
-<a href="https://github.com/heindall92/atlas-grc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Atlas GRC"></picture></a>
-<a href="https://yoandyramirez.com/proyectos/atlas-grc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/ficha-dark.svg"><img src="assets/botones/ficha-light.svg" height="36" alt="Ficha: Atlas GRC"></picture></a>
 </p>
 </td>
 </tr>
@@ -94,10 +93,11 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/megalodon-dark.webp"><img src="assets/tarjetas/megalodon-light.webp" width="100%" alt="Megalodon: Laboratorio de Wireshark en el navegador: capturas sintéticas de un pentest de laboratorio, filtros que se validan mientras escribes y retos desde el saludo TCP hasta la inyección SQL, Kerberos y la caza en el SOC. 8 módulos · 58 retos · 578 paquetes exportables a .pcapng."></picture></a>
+<a href="https://heindall92.github.io/atlas-grc/app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/atlas-dark.webp"><img src="assets/tarjetas/atlas-light.webp" width="100%" alt="Atlas GRC: Aprende la ISO/IEC 27001 desde cero con lecciones cortas, jefes por bloque y la empresa ficticia Albatrel, cuyo SGSI construyes paso a paso. 29 unidades · 93 controles · 280 preguntas."></picture></a>
 <p>
-<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Megalodon"></picture></a>
-<a href="https://github.com/heindall92/megalodon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Megalodon"></picture></a>
+<a href="https://heindall92.github.io/atlas-grc/app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Atlas GRC"></picture></a>
+<a href="https://github.com/heindall92/atlas-grc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Atlas GRC"></picture></a>
+<a href="https://yoandyramirez.com/proyectos/atlas-grc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/ficha-dark.svg"><img src="assets/botones/ficha-light.svg" height="36" alt="Ficha: Atlas GRC"></picture></a>
 </p>
 </td>
 <td width="50%" valign="top">
