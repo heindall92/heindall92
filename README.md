@@ -28,6 +28,17 @@ Lo que me diferencia es el **puente**: un hallazgo técnico no sirve de nada has
   <img src="assets/stats-light.svg" width="100%" alt="10 años administrando sistemas, 94 máquinas en Hack The Box, top 0,31 % global en HTB Sherlocks, 16 normas y leyes en Rosetta y 0 peticiones a terceros.">
 </picture>
 
+## Proyecto estrella
+
+**Megalodon** es Wireshark en el navegador y en español: un pentest de laboratorio en miniatura, capturado paquete a paquete, para aprender a leer la red como lo hace un pentester o un analista SOC.
+
+<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/megalodon-destacado-dark.webp"><img src="assets/tarjetas/megalodon-destacado-light.webp" width="100%" alt="Megalodon, proyecto estrella: laboratorio de Wireshark en el navegador para leer la red como un pentester, con capturas sintéticas de un pentest de laboratorio, filtros que se validan mientras escribes y retos que se comprueban contra los paquetes. Practica el saludo TCP, HTTP, DNS y TLS; escaneo SYN, fuerza bruta, SQLi y XSS; Kerberos, SMB2 y NTLM en Directorio Activo; y caza en el SOC con ARP spoofing, C2 y exfiltración DNS. 8 módulos, 58 retos, 578 paquetes exportables a .pcapng. Un solo archivo HTML, sin servidor ni cuenta y sin peticiones a terceros."></picture></a>
+
+<p>
+<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Megalodon"></picture></a>
+<a href="https://github.com/heindall92/megalodon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Megalodon"></picture></a>
+</p>
+
 ## Proyectos destacados
 
 Lo que he construido, listo para probar. Las que tienen demo funcionan en el navegador y los datos no salen de tu equipo.
@@ -94,21 +105,12 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/megalodon-dark.webp"><img src="assets/tarjetas/megalodon-light.webp" width="100%" alt="Megalodon: Laboratorio de Wireshark en el navegador: capturas sintéticas de un pentest de laboratorio, filtros que se validan mientras escribes y retos desde el saludo TCP hasta la inyección SQL, Kerberos y la caza en el SOC. 8 módulos · 58 retos · 578 paquetes exportables a .pcapng."></picture></a>
-<p>
-<a href="https://heindall92.github.io/megalodon/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Megalodon"></picture></a>
-<a href="https://github.com/heindall92/megalodon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Megalodon"></picture></a>
-</p>
-</td>
-<td width="50%" valign="top">
 <a href="https://heindall92.github.io/Blue-Jr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/bluejr-dark.webp"><img src="assets/tarjetas/bluejr-light.webp" width="100%" alt="Blue-Jr: Una semana de turnos de nivel 1 en el SOC de una empresa ficticia: alertas con registros de Windows, cortafuegos, proxy o EDR mezclados con ruido, corrección al cerrar cada ticket e historial exportable. 40 alertas · 5 turnos · MITRE ATT&amp;CK."></picture></a>
 <p>
 <a href="https://heindall92.github.io/Blue-Jr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Blue-Jr"></picture></a>
 <a href="https://github.com/heindall92/Blue-Jr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Blue-Jr"></picture></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://riskmanager-jr.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/riskmanager-dark.webp"><img src="assets/tarjetas/riskmanager-light.webp" width="100%" alt="RiskManager-Jr: Auditas a Brisa, el asistente de IA de una agencia de viajes ficticia, y el CRM en la nube al que se conecta: alcance, pruebas de inyección y fugas, evidencias selladas, hallazgos, reprueba e informe. 14 ejercicios · OWASP LLM · RIA · ISO/IEC 42001."></picture></a>
 <p>
@@ -116,6 +118,8 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <a href="https://github.com/heindall92/RiskManager-Jr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: RiskManager-Jr"></picture></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://heindall92.github.io/WhiteFox/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/whitefox-dark.webp"><img src="assets/tarjetas/whitefox-light.webp" width="100%" alt="WhiteFox: Consola al estilo de Nessus sobre una red ficticia con fallos conocidos (MS17-010, Zerologon, Log4Shell): escanear con y sin credenciales, priorizar con CVSS, VPR, EPSS y KEV e informar a dirección. Sin afiliación con Tenable. 9 equipos · 32 ejercicios · manual de 12 capítulos."></picture></a>
 <p>
@@ -123,8 +127,6 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <a href="https://github.com/heindall92/WhiteFox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: WhiteFox"></picture></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://cbom-pqc-lab.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/cbom-dark.webp"><img src="assets/tarjetas/cbom-light.webp" width="100%" alt="CBOM &amp; PQC Lab: Inventaria la criptografía de una entidad financiera a partir de certificados y configuraciones, mide su exposición post-cuántica con el teorema de Mosca y planifica la migración a los estándares NIST PQC. FIPS 203/204/205 · DORA · CBOM CycloneDX 1.6."></picture></a>
 <p>
@@ -132,6 +134,8 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <a href="https://github.com/heindall92/cbom-pqc-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: CBOM &amp; PQC Lab"></picture></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://heindall92.github.io/astrolabio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/astrolabio-dark.webp"><img src="assets/tarjetas/astrolabio-light.webp" width="100%" alt="Astrolabio: Prepara la entrevista con el método STAR: escribes tus historias, el analizador las puntúa de 0 a 100 mientras escribes y luego las defiendes ante recruiters simulados que repreguntan. 13 rutas por rol, de Red Team a GRC · ES/EN."></picture></a>
 <p>
@@ -139,8 +143,6 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <a href="https://github.com/heindall92/astrolabio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Astrolabio"></picture></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://heindall92.github.io/grc_ens_compliance_studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/ens-dark.webp"><img src="assets/tarjetas/ens-light.webp" width="100%" alt="ENS Compliance Studio: Concilia la categorización del ENS, el análisis de riesgos MAGERIT y la Declaración de Aplicabilidad con los hallazgos de un pentest, y señala lo que no cuadra antes de la auditoría de certificación. 73 medidas del Anexo II · 27 reglas de preauditoría."></picture></a>
 <p>
@@ -148,18 +150,15 @@ Escenarios para practicar el trabajo de cada puesto, de la red al informe.
 <a href="https://github.com/heindall92/grc_ens_compliance_studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: ENS Compliance Studio"></picture></a>
 </p>
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
 **Cómo están hechos los laboratorios**
 
 - Reproducen el trabajo real de un pentester, un analista SOC o un auditor GRC, con empresas y redes ficticias.
 - Funcionan en el navegador, sin servidor ni cuenta, y nada sale de tu equipo.
 - Astrolabio sirve para preparar la entrevista de esos mismos puestos.
-- El código de RiskManager-Jr es público, pero con todos los derechos reservados: se puede leer y probar, no reutilizar.
-
-</td>
-</tr>
-</table>
+- El código de Megalodon y RiskManager-Jr es público, pero con todos los derechos reservados: se puede leer y probar, no reutilizar.
 
 ## En comunidad
 
@@ -240,7 +239,7 @@ Si trabajas en consultoría, banca o cumplimiento en España o Latinoamérica y 
 
 Junior pentester (eJPTv2) with 10 years as a systems, network and Active Directory administrator for domains of 3,000+ users. Hack The Box Pro rank with 94 machines, top 0.31 % worldwide in HTB Sherlocks (DFIR and CTI). Completed a Master's in Cybersecurity & AI at Evolve Academy in October 2026, with the highest distinction for the final project, Valhalla SOC. Looking for a first role as a junior pentester, SOC analyst or GRC consultant.
 
-I bridge offensive security and GRC with open-source tools that run in the browser without sending data anywhere: Rosetta Multinorma (594 requirements from 16 standards and laws on 152 unified controls), CTEM-Nexus (exposure management and attack paths), ARGOS (a hacking-style GRC lab, presented at NicaHackFest 2026) and Atlas GRC (ISO/IEC 27001 from scratch). Hands-on labs: Megalodon (Wireshark), Blue-Jr (SOC tier 1), RiskManager-Jr (auditing an AI assistant), WhiteFox (vulnerability management), CBOM & PQC Lab (post-quantum cryptography), Astrolabio (interview prep) and ENS Compliance Studio. I also collaborate on Nexus GRC Lion, led by Himar De León González.
+I bridge offensive security and GRC with open-source tools that run in the browser without sending data anywhere: Rosetta Multinorma (594 requirements from 16 standards and laws on 152 unified controls), CTEM-Nexus (exposure management and attack paths), ARGOS (a hacking-style GRC lab, presented at NicaHackFest 2026) and Atlas GRC (ISO/IEC 27001 from scratch). Flagship project: Megalodon, a Wireshark lab in the browser (8 modules, 58 challenges, 578 packets exportable to .pcapng). Hands-on labs: Blue-Jr (SOC tier 1), RiskManager-Jr (auditing an AI assistant), WhiteFox (vulnerability management), CBOM & PQC Lab (post-quantum cryptography), Astrolabio (interview prep) and ENS Compliance Studio. I also collaborate on Nexus GRC Lion, led by Himar De León González.
 
 Based in Huelva, Spain. Remote, on-site in Huelva, and on-site or hybrid in Seville. Spanish native.
 
