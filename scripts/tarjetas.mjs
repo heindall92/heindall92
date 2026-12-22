@@ -4,10 +4,11 @@
  * GitHub no admite CSS en un README, así que cada tarjeta se maqueta aquí en HTML con los mismos tokens que
  * generar.mjs y la tipografía Geist, se fotografía con Playwright a 2x y se guarda en WebP con las esquinas
  * transparentes, para que encaje sobre el fondo claro, oscuro o atenuado de GitHub.
- * Las capturas salen de scripts/capturas/, copiadas del portfolio (yoandyramirez.com).
+ * Las capturas salen de scripts/capturas/ y los textos, en español e inglés, de datos.mjs.
  * Si un texto no cabe en la tarjeta, el script falla en vez de cortarlo.
  *
- * Uso: node scripts/tarjetas.mjs   (requiere el paquete playwright con Chromium) */
+ * Uso: node scripts/tarjetas.mjs   (requiere el paquete playwright con Chromium;
+ * CHROMIUM=/ruta usa un navegador ya instalado) */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -15,6 +16,8 @@ import { createRequire } from 'node:module';
 
 /* require respeta NODE_PATH, así sirve también un playwright instalado de forma global */
 const { chromium } = createRequire(import.meta.url)('playwright');
+
+import { TARJETAS, DESTACADO, enIdioma, tarjetaMovil } from './datos.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'scripts/capturas');
@@ -32,73 +35,6 @@ const THEMES = {
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const icon = (name, size = 14) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[name].map(([tag, a]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(' ')}/>`).join('')}</svg>`;
 
-/* id: nombre del fichero · shot: [claro, oscuro] · chips: [texto, tono] con tono acc | warn | neutro
- * slug: línea mono bajo el título · desc: lo que hace (fiel al README del proyecto) · dato: cifras del README */
-export const TARJETAS = [
-  /* Proyectos destacados */
-  { id: 'rosetta', name: 'Rosetta Multinorma', shot: ['rosetta-inicio-claro.webp', 'rosetta-panel-oscuro.webp'], chips: [['GRC', 'acc']], slug: 'heindall92/rosetta_multinorma',
-    desc: 'Mapa de cumplimiento multinorma en español. Cada requisito apunta al control unificado que lo cubre, mide el cumplimiento por norma y ordena lo que falta por implantar.',
-    dato: ['layers', '594 requisitos de 16 normas y leyes sobre 152 controles'] },
-  { id: 'ctem', name: 'CTEM-Nexus', shot: ['ctem-rutas-claro.webp', 'ctem-rutas-oscuro.webp'], chips: [['Exposición', 'acc']], slug: 'heindall92/ctem-nexus',
-    desc: 'Gestión continua de la exposición. Prioriza vulnerabilidades por explotación real (EPSS, CISA KEV), dibuja las rutas de ataque hasta los activos críticos y genera el plan de remediación.',
-    dato: ['waypoints', '11 importadores · 50.000 hallazgos fluidos en el navegador'] },
-  { id: 'valhalla', name: 'Valhalla SOC', shot: ['valhalla-overview.png', 'valhalla-overview.png'], chips: [['SOC', 'acc']], slug: 'heindall92/Proyecto-Master-Ciberseguridad-Evolve-Yoandy',
-    desc: 'Centro de operaciones de seguridad de laboratorio: honeypot Cowrie, SIEM Wazuh y una interfaz propia de triaje con IA 100 % local (Ollama) y runbooks alineados con NIST.',
-    dato: ['graduation-cap', 'Proyecto final del Máster · Matrícula de Honor'] },
-  { id: 'argos', name: 'ARGOS', shot: ['argos-hoy-claro.webp', 'argos-hoy-oscuro.webp'], chips: [['GRC', 'acc']], slug: 'heindall92/argos-grc',
-    desc: 'Laboratorio de práctica GRC al estilo de una máquina de hacking: casos con evidencias, flags, simulacros con reloj y repaso espaciado, con la fuente citada en cada corrección.',
-    dato: ['eye', '190 preguntas · 15 máquinas · 13 simulacros'] },
-  { id: 'darkspear', name: 'dark_spear', shot: ['dark-cover.jpg', 'dark-cover.jpg'], chips: [['Ofensiva', 'acc'], ['En desarrollo', 'warn']], slug: 'heindall92/dark_spear',
-    desc: 'Plataforma de auditoría autorizada por fases PTES, con el alcance bloqueado en el servidor, aprobación humana en las acciones peligrosas e informes con evidencia hasheada.',
-    dato: ['crosshair', 'CVSS · CWE · MITRE ATT&CK'] },
-  { id: 'atlas', name: 'Atlas GRC', shot: ['atlas-inicio-claro.webp', 'atlas-inicio-oscuro.webp'], chips: [['GRC', 'acc'], ['Beta', 'warn']], slug: 'heindall92/atlas-grc',
-    desc: 'Aprende la ISO/IEC 27001 desde cero con lecciones cortas, jefes por bloque y la empresa ficticia Albatrel, cuyo SGSI construyes paso a paso.',
-    dato: ['book-open', '29 unidades · 93 controles · 280 preguntas'] },
-  /* Laboratorios prácticos, en el orden del portfolio (Megalodon va aparte, como proyecto estrella) */
-  { id: 'bluejr', name: 'Blue-Jr', shot: ['bluejr-inicio-claro.webp', 'bluejr-inicio-oscuro.webp'], chips: [['SOC', 'acc']], slug: 'heindall92/Blue-Jr',
-    desc: 'Una semana de turnos de nivel 1 en el SOC de una empresa ficticia: alertas con registros de Windows, cortafuegos, proxy o EDR mezclados con ruido, corrección al cerrar cada ticket e historial exportable.',
-    dato: ['radar', '40 alertas · 5 turnos · MITRE ATT&CK'] },
-  { id: 'riskmanager', name: 'RiskManager-Jr', shot: ['riskmanager-jr-inicio-claro.webp', 'riskmanager-jr-inicio-oscuro.webp'], chips: [['Auditoría de IA', 'acc']], slug: 'heindall92/RiskManager-Jr',
-    desc: 'Auditas a Brisa, el asistente de IA de una agencia de viajes ficticia, y el CRM en la nube al que se conecta: alcance, pruebas de inyección y fugas, evidencias selladas, hallazgos, reprueba e informe.',
-    dato: ['bot', '14 ejercicios · OWASP LLM · RIA · ISO/IEC 42001'] },
-  { id: 'whitefox', name: 'WhiteFox', shot: ['whitefox-inicio-claro.webp', 'whitefox-inicio-oscuro.webp'], chips: [['Vulnerabilidades', 'acc']], slug: 'heindall92/WhiteFox',
-    desc: 'Consola al estilo de Nessus sobre una red ficticia con fallos conocidos (MS17-010, Zerologon, Log4Shell): escanear con y sin credenciales, priorizar con CVSS, VPR, EPSS y KEV e informar a dirección. Sin afiliación con Tenable.',
-    dato: ['target', '9 equipos · 32 ejercicios · manual de 12 capítulos'] },
-  { id: 'cbom', name: 'CBOM & PQC Lab', shot: ['cbom-pqc-inicio-claro.webp', 'cbom-pqc-inicio-oscuro.webp'], chips: [['Criptografía', 'acc'], ['Beta', 'warn']], slug: 'heindall92/cbom-pqc-lab',
-    desc: 'Inventaria la criptografía de una entidad financiera a partir de certificados y configuraciones, mide su exposición post-cuántica con el teorema de Mosca y planifica la migración a los estándares NIST PQC.',
-    dato: ['lock', 'FIPS 203/204/205 · DORA · CBOM CycloneDX 1.6'] },
-  { id: 'astrolabio', name: 'Astrolabio', shot: ['astrolabio-inicio-claro.webp', 'astrolabio-inicio-oscuro.webp'], chips: [['Entrevistas', 'acc']], slug: 'heindall92/astrolabio',
-    desc: 'Prepara la entrevista con el método STAR: escribes tus historias, el analizador las puntúa de 0 a 100 mientras escribes y luego las defiendes ante recruiters simulados que repreguntan.',
-    dato: ['orbit', '13 rutas por rol, de Red Team a GRC · ES/EN'] },
-  { id: 'ens', name: 'ENS Compliance Studio', shot: ['ens-studio-inicio-claro.webp', 'ens-studio-inicio-oscuro.webp'], chips: [['Cumplimiento ENS', 'acc']], slug: 'heindall92/grc_ens_compliance_studio',
-    desc: 'Concilia la categorización del ENS, el análisis de riesgos MAGERIT y la Declaración de Aplicabilidad con los hallazgos de un pentest, y señala lo que no cuadra antes de la auditoría de certificación.',
-    dato: ['shield-check', '73 medidas del Anexo II · 27 reglas de preauditoría'] },
-  /* Comunidad */
-  { id: 'nexus', name: 'Nexus GRC Lion', shot: ['nexus-lion-panel-claro.webp', 'nexus-lion-panel-oscuro.webp'], chips: [['GRC', 'acc'], ['Colaboración', 'neutro']], slug: 'Himardlg/lion-grc-nexus',
-    desc: 'Evalúa varias normas a la vez (ENS, ISO/IEC 27001, NIS2, ISO/IEC 42001 y DORA). Lo dirige y desarrolla Himar De León González; yo colaboro en el diseño, la arquitectura y el catálogo de controles.',
-    dato: ['users', 'Código abierto · GPL v2 · catálogo derivado de Rosetta'] },
-  { id: 'charla', name: 'ARGOS en NicaHackFest 2026', shot: ['certificado-nicahackfest-2026.webp', 'certificado-nicahackfest-2026.webp'], fit: 'contain', chips: [['Charla', 'acc']], slug: 'NicaHackFest 2026 · comunidad NicaSecurity',
-    desc: 'El 22 de noviembre de 2026 presenté ARGOS, practicar GRC como se practica el hacking, en el espacio NicaBuilds de la primera edición. La organización me entregó un certificado de reconocimiento.',
-    dato: ['play', 'Grabación en YouTube · mi charla empieza en el minuto 7:22'] },
-];
-
-/* Proyecto estrella: Megalodon, el repositorio con más estrellas y forks del perfil. Va primero y a ancho
- * completo, con la portada del laboratorio a la izquierda y lo que se practica a la derecha. Textos y cifras
- * sacados del README de heindall92/megalodon. */
-export const DESTACADO = {
-  id: 'megalodon-destacado', name: 'Megalodon', shot: ['megalodon-inicio-claro.webp', 'megalodon-inicio-oscuro.webp'],
-  chips: [['Proyecto estrella', 'acc'], ['Redes', 'neutro'], ['SOC', 'neutro']], slug: 'heindall92/megalodon',
-  desc: 'Laboratorio de Wireshark en el navegador para leer la red como un pentester: capturas sintéticas de un pentest de laboratorio, filtros que se validan mientras escribes y retos que se comprueban contra los paquetes.',
-  puntos: [
-    ['network', 'El saludo TCP, HTTP, DNS y lo que TLS deja ver'],
-    ['bug', 'Escaneo SYN, fuerza bruta, SQLi y XSS en el tráfico'],
-    ['key-round', 'Directorio Activo: Kerberos, SMB2 y NTLM'],
-    ['radar', 'Caza en el SOC: ARP spoofing, C2 y exfiltración DNS'],
-  ],
-  cifras: [['8', 'módulos'], ['58', 'retos'], ['578', 'paquetes'], ['.pcapng', 'para tu Wireshark']],
-  dato: ['lock', 'Un solo archivo HTML · sin servidor ni cuenta · 0 peticiones a terceros'],
-};
-
 /* A ancho completo el README mide unos 880 px, así que la tarjeta se maqueta a 1240 px: a esa escala el texto
  * se lee como el de las tarjetas de media columna. */
 const WD = 1240;
@@ -106,7 +42,7 @@ function htmlDestacado(th, c) {
   const t = THEMES[th];
   const shot = c.shot[th === 'light' ? 0 : 1];
   const chip = ([txt, tono]) => `<span class="chip ${tono}">${esc(txt)}</span>`;
-  return `<!doctype html><html><head><meta charset="utf-8"><style>
+  return `<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
 @font-face{font-family:'Geist';src:url(data:font/woff2;base64,${GEIST}) format('woff2');font-weight:100 900}
 @font-face{font-family:'Geist Mono';src:url(data:font/woff2;base64,${GEIST_MONO}) format('woff2');font-weight:100 900}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -153,7 +89,7 @@ function html(th, c, H) {
   const shot = c.shot[th === 'light' ? 0 : 1];
   const mime = shot.endsWith('.png') ? 'image/png' : shot.endsWith('.jpg') ? 'image/jpeg' : 'image/webp';
   const chip = ([txt, tono]) => `<span class="chip ${tono}">${esc(txt)}</span>`;
-  return `<!doctype html><html><head><meta charset="utf-8"><style>
+  return `<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
 @font-face{font-family:'Geist';src:url(data:font/woff2;base64,${GEIST}) format('woff2');font-weight:100 900}
 @font-face{font-family:'Geist Mono';src:url(data:font/woff2;base64,${GEIST_MONO}) format('woff2');font-weight:100 900}
 *{box-sizing:border-box;margin:0}
@@ -180,71 +116,75 @@ h3{font-size:30px;font-weight:650;letter-spacing:-.02em;line-height:1.15;white-s
 <div class="dato">${icon(c.dato[0], 18)}<span>${esc(c.dato[1])}</span></div></div></div></body></html>`;
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  fs.mkdirSync(OUT, { recursive: true });
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: W + 40, height: 1200 }, deviceScaleFactor: 2 });
+/* WebP con transparencia desde el propio Chromium: sin dependencias extra */
+async function guardar(page, fichero) {
+  const png = await page.locator('.card').screenshot({ omitBackground: true });
+  const webp = await page.evaluate(async (data) => {
+    const img = new Image(); img.src = `data:image/png;base64,${data}`; await img.decode();
+    const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+    cv.getContext('2d').drawImage(img, 0, 0);
+    return cv.toDataURL('image/webp', 0.9).split(',')[1];
+  }, png.toString('base64'));
+  fs.writeFileSync(fichero, Buffer.from(webp, 'base64'));
+}
+async function pintar(page, contenido) {
+  await page.setContent(contenido, { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
+}
+
+const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
+const page = await browser.newPage({ viewport: { width: W + 40, height: 1200 }, deviceScaleFactor: 2 });
+const temas = Object.keys(THEMES);
+const errores = [];
+let total = 0;
+for (const lang of ['es', 'en']) {
+  const out = lang === 'es' ? OUT : path.join(OUT, 'en');
+  fs.mkdirSync(out, { recursive: true });
+  const estrella = enIdioma(DESTACADO, lang);
+  const lista = [...TARJETAS.map((c) => enIdioma(c, lang)), tarjetaMovil(estrella)];
+  await page.setViewportSize({ width: W + 40, height: 1200 });
   /* Primera pasada: altura natural de cada tarjeta. Todas se dibujan a la de la más alta, para que las filas
-   * de la tabla del README queden alineadas sin huecos grandes. */
+   * del README queden alineadas sin huecos grandes. */
   let H = 0;
-  for (const c of TARJETAS) for (const th of Object.keys(THEMES)) {
-    await page.setContent(html(th, c, 0).replace('.dato{margin-top:auto;', '.dato{margin-top:22px;'), { waitUntil: 'load' });
-    await page.evaluate(() => document.fonts.ready);
+  for (const c of lista) {
+    await pintar(page, html('light', c, 0).replace('.dato{margin-top:auto;', '.dato{margin-top:22px;'));
     H = Math.max(H, await page.evaluate(() => Math.ceil(document.querySelector('.card').getBoundingClientRect().height)));
   }
-  console.log(`Altura común: ${H} px`);
-  const errores = [];
-  for (const c of TARJETAS) for (const th of Object.keys(THEMES)) {
-    await page.setContent(html(th, c, H), { waitUntil: 'load' });
-    await page.evaluate(() => document.fonts.ready);
+  console.log(`Altura común (${lang}): ${H} px`);
+  for (const c of lista) for (const th of temas) {
+    await pintar(page, html(th, c, H));
     /* Nada puede desbordar: ni la cabecera, ni el slug, ni la descripción sobre la línea de datos */
     const fallo = await page.evaluate(() => {
       const q = (s) => document.querySelector(s);
       const r = (s) => q(s).getBoundingClientRect();
-      const out = [];
-      if (q('.top').scrollWidth > q('.top').clientWidth + 1) out.push('cabecera demasiado ancha');
-      if (q('.slug').scrollWidth > q('.slug').clientWidth + 1) out.push('slug cortado');
-      if (q('.dato').scrollWidth > q('.dato').clientWidth + 1) out.push('dato demasiado largo');
-      if (r('.desc').bottom > r('.dato').top - 8) out.push('descripción demasiado larga');
-      return out;
+      const f = [];
+      if (q('.top').scrollWidth > q('.top').clientWidth + 1) f.push('cabecera demasiado ancha');
+      if (q('.slug').scrollWidth > q('.slug').clientWidth + 1) f.push('slug cortado');
+      if (q('.dato').scrollWidth > q('.dato').clientWidth + 1) f.push('dato demasiado largo');
+      if (r('.desc').bottom > r('.dato').top - 8) f.push('descripción demasiado larga');
+      return f;
     });
-    if (fallo.length) errores.push(`${c.id} (${th}): ${fallo.join(', ')}`);
-    const png = await page.locator('.card').screenshot({ omitBackground: true });
-    /* WebP con transparencia desde el propio Chromium: sin dependencias extra */
-    const webp = await page.evaluate(async (data) => {
-      const img = new Image(); img.src = `data:image/png;base64,${data}`; await img.decode();
-      const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
-      cv.getContext('2d').drawImage(img, 0, 0);
-      return cv.toDataURL('image/webp', 0.9).split(',')[1];
-    }, png.toString('base64'));
-    fs.writeFileSync(path.join(OUT, `${c.id}-${th}.webp`), Buffer.from(webp, 'base64'));
+    if (fallo.length) errores.push(`${lang}/${c.id} (${th}): ${fallo.join(', ')}`);
+    await guardar(page, path.join(out, `${c.id}-${th}.webp`)); total++;
   }
   /* Tarjeta del proyecto estrella, con las mismas comprobaciones de desbordamiento */
   await page.setViewportSize({ width: WD + 40, height: 1200 });
-  for (const th of Object.keys(THEMES)) {
-    await page.setContent(htmlDestacado(th, DESTACADO), { waitUntil: 'load' });
-    await page.evaluate(() => document.fonts.ready);
+  for (const th of temas) {
+    await pintar(page, htmlDestacado(th, estrella));
     const fallo = await page.evaluate(() => {
-      const out = [];
+      const f = [];
       const over = (el) => el.scrollWidth > el.clientWidth + 1;
       const txt = document.querySelector('.txt');
-      if (txt.scrollHeight > txt.clientHeight + 1) out.push(`columna de texto demasiado alta (${txt.scrollHeight} de ${txt.clientHeight} px)`);
-      for (const s of ['.chips', '.slug', '.dato', 'h2']) if (over(document.querySelector(s))) out.push(`${s} demasiado ancho`);
-      document.querySelectorAll('li').forEach((el) => { if (over(el)) out.push(`punto demasiado largo: ${el.textContent}`); });
-      document.querySelectorAll('.cifra').forEach((el) => { if (over(el)) out.push(`cifra demasiado larga: ${el.textContent}`); });
-      return out;
+      if (txt.scrollHeight > txt.clientHeight + 1) f.push(`columna de texto demasiado alta (${txt.scrollHeight} de ${txt.clientHeight} px)`);
+      if (txt.scrollWidth > txt.clientWidth + 1) f.push('columna de texto demasiado ancha');
+      for (const s of ['.chips', '.slug', '.dato', 'h2']) if (over(document.querySelector(s))) f.push(`${s} demasiado ancho`);
+      document.querySelectorAll('li, .cifra').forEach((el) => { if (over(el)) f.push(`no cabe: ${el.textContent}`); });
+      return f;
     });
-    if (fallo.length) errores.push(`${DESTACADO.id} (${th}): ${fallo.join(', ')}`);
-    const png = await page.locator('.card').screenshot({ omitBackground: true });
-    const webp = await page.evaluate(async (data) => {
-      const img = new Image(); img.src = `data:image/png;base64,${data}`; await img.decode();
-      const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
-      cv.getContext('2d').drawImage(img, 0, 0);
-      return cv.toDataURL('image/webp', 0.9).split(',')[1];
-    }, png.toString('base64'));
-    fs.writeFileSync(path.join(OUT, `${DESTACADO.id}-${th}.webp`), Buffer.from(webp, 'base64'));
+    if (fallo.length) errores.push(`${lang}/${estrella.id} (${th}): ${fallo.join(', ')}`);
+    await guardar(page, path.join(out, `${estrella.id}-${th}.webp`)); total++;
   }
-  await browser.close();
-  if (errores.length) { console.error(`Textos que no caben:\n  ${errores.join('\n  ')}`); process.exit(1); }
-  console.log(`OK: ${(TARJETAS.length + 1) * 2} tarjetas WebP en assets/tarjetas/`);
 }
+await browser.close();
+if (errores.length) { console.error(`Textos que no caben:\n  ${errores.join('\n  ')}`); process.exit(1); }
+console.log(`OK: ${total} tarjetas WebP en assets/tarjetas/`);

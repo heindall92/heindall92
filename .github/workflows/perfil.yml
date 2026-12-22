@@ -1,0 +1,20 @@
+# Comprueba que los dos README salen de los datos y que no falta ni sobra ninguna imagen.
+name: Perfil
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node scripts/readme.mjs --comprobar
+      - name: Los SVG son los que genera el script
+        run: node scripts/generar.mjs && git diff --exit-code -- assets
