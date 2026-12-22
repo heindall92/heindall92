@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="165" height="36" viewBox="0 0 165 36" role="img" aria-label="Probar la demo"><title>Probar la demo</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="36" viewBox="0 0 162 36" role="img" aria-label="Probar la demo"><title>Probar la demo</title><style>
 
-text{font-family:'Geist', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;fill:#eef1f3}
+/* El color base se hereda de svg: puesto en text ganaría al atributo fill de cada rótulo */
+svg{fill:#eef1f3}
+text{font-family:'Geist', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif}
 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace}
 /* Visible por defecto: si el visor no anima el SVG, el contenido se ve igual */
 .in{animation:in .9s cubic-bezier(.32,.72,0,1) both}
@@ -10,4 +12,4 @@ text{font-family:'Geist', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Seg
 @keyframes flow{to{stroke-dashoffset:-22}}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><rect x=".5" y=".5" width="164" height="35" rx="18" fill="#6b9bff" stroke="#6b9bff"/><g transform="translate(15 10) scale(0.6666666666666666)" fill="none" stroke="#08090b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></g><text x="39" y="23" font-size="14" font-weight="600" fill="#08090b">Probar la demo</text></svg>
+</style><rect x=".5" y=".5" width="161" height="35" rx="17.5" fill="#6b9bff" stroke="#6b9bff"/><g transform="translate(15 10) scale(0.6666666666666666)" fill="none" stroke="#08090b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></g><text x="39" y="23" font-size="14" font-weight="600" textLength="105" lengthAdjust="spacingAndGlyphs" style="fill:#08090b">Probar la demo</text></svg>
