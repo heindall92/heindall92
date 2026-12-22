@@ -116,10 +116,10 @@ ${boton('codigo', cod(m.slug), `${L('Código', 'Code')}: ${m.name}`)}
 ${rejilla(['ctem', 'valhalla', 'rosetta', 'darkspear', 'riskmanager', 'argos'])}
 
 <details>
-<summary><b>${L('Ocho laboratorios más para practicar', 'Eight more hands-on labs')}</b>: ${L('web, SOC, vulnerabilidades, ISO 27001, ENS, criptografía y entrevistas', 'web, SOC, vulnerabilities, ISO 27001, ENS, cryptography and interviews')}</summary>
+<summary><b>${L('Nueve laboratorios más para practicar', 'Nine more hands-on labs')}</b>: ${L('web, SOC, vulnerabilidades, ISO 27001, ENS, criptografía y entrevistas', 'web, SOC, vulnerabilities, ISO 27001, ENS, cryptography and interviews')}</summary>
 <br>
 
-${rejilla(['zap', 'curl', 'bluejr', 'whitefox', 'atlas', 'ens', 'cbom', 'astrolabio'])}
+${rejilla(['zap', 'curl', 'xss', 'bluejr', 'whitefox', 'atlas', 'ens', 'cbom', 'astrolabio'])}
 
 </details>
 

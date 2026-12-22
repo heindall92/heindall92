@@ -76,7 +76,7 @@ Lo que me diferencia es el **puente**: un hallazgo técnico no sirve de nada has
 <br clear="all">
 
 <details>
-<summary><b>Ocho laboratorios más para practicar</b>: web, SOC, vulnerabilidades, ISO 27001, ENS, criptografía y entrevistas</summary>
+<summary><b>Nueve laboratorios más para practicar</b>: web, SOC, vulnerabilidades, ISO 27001, ENS, criptografía y entrevistas</summary>
 <br>
 
 <table align="left"><tr><td>
@@ -90,6 +90,12 @@ Lo que me diferencia es el **puente**: un hallazgo técnico no sirve de nada has
 <br>
 <a href="https://curl-lab-heindall92.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: Lab curl"></picture></a>
 <a href="https://github.com/heindall92/curl-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: Lab curl"></picture></a>
+</td></tr></table>
+<table align="left"><tr><td>
+<a href="https://xss-lab-heindall92.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/xss-dark.webp"><img src="assets/tarjetas/xss-light.webp" width="380" alt="XSS Lab. Aprende Cross-Site Scripting por contextos, como lo pide el eWPT: escribes el payload, un asistente te dice qué falta y qué estorba, y cada reto trae su defensa y su prueba de la OWASP WSTG. Todo simulado en una caja de arena sin red. 10 sesiones · 70 ejercicios · 38 retos · 3 auditorías."></picture></a>
+<br>
+<a href="https://xss-lab-heindall92.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/demo-dark.svg"><img src="assets/botones/demo-light.svg" height="36" alt="Probar la demo: XSS Lab"></picture></a>
+<a href="https://github.com/heindall92/xss-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/codigo-dark.svg"><img src="assets/botones/codigo-light.svg" height="36" alt="Código: XSS Lab"></picture></a>
 </td></tr></table>
 <table align="left"><tr><td>
 <a href="https://heindall92.github.io/Blue-Jr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/bluejr-dark.webp"><img src="assets/tarjetas/bluejr-light.webp" width="380" alt="Blue-Jr. Una semana de turnos de nivel 1 en el SOC de una empresa ficticia: alertas con registros de Windows, cortafuegos, proxy o EDR mezclados con ruido, corrección al cerrar cada ticket e historial exportable. 40 alertas · 5 turnos · MITRE ATT&amp;CK."></picture></a>
