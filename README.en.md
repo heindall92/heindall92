@@ -76,7 +76,7 @@ What sets me apart is the **bridge**: a technical finding is worth nothing until
 <br clear="all">
 
 <details>
-<summary><b>Eight more hands-on labs</b>: web, SOC, vulnerabilities, ISO 27001, ENS, cryptography and interviews</summary>
+<summary><b>Nine more hands-on labs</b>: web, SOC, vulnerabilities, ISO 27001, ENS, cryptography and interviews</summary>
 <br>
 
 <table align="left"><tr><td>
@@ -90,6 +90,12 @@ What sets me apart is the **bridge**: a technical finding is worth nothing until
 <br>
 <a href="https://curl-lab-heindall92.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/botones/demo-dark.svg"><img src="assets/en/botones/demo-light.svg" height="36" alt="Try the demo: Lab curl"></picture></a>
 <a href="https://github.com/heindall92/curl-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/botones/codigo-dark.svg"><img src="assets/en/botones/codigo-light.svg" height="36" alt="Code: Lab curl"></picture></a>
+</td></tr></table>
+<table align="left"><tr><td>
+<a href="https://xss-lab-heindall92.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/en/xss-dark.webp"><img src="assets/tarjetas/en/xss-light.webp" width="380" alt="XSS Lab. Learn Cross-Site Scripting by context, as the eWPT expects: you write the payload, an assistant shows what is missing or in the way, and each challenge brings its fix and OWASP WSTG test. All simulated in an offline sandbox. 10 sessions · 70 exercises · 38 challenges · 3 audits."></picture></a>
+<br>
+<a href="https://xss-lab-heindall92.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/botones/demo-dark.svg"><img src="assets/en/botones/demo-light.svg" height="36" alt="Try the demo: XSS Lab"></picture></a>
+<a href="https://github.com/heindall92/xss-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/botones/codigo-dark.svg"><img src="assets/en/botones/codigo-light.svg" height="36" alt="Code: XSS Lab"></picture></a>
 </td></tr></table>
 <table align="left"><tr><td>
 <a href="https://heindall92.github.io/Blue-Jr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/en/bluejr-dark.webp"><img src="assets/tarjetas/en/bluejr-light.webp" width="380" alt="Blue-Jr. A week of tier-1 shifts in a fictional company's SOC: alerts with Windows, firewall, proxy and EDR logs mixed with noise, feedback when you close each ticket and an exportable record. 40 alerts · 5 shifts · MITRE ATT&amp;CK."></picture></a>

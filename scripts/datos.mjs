@@ -77,6 +77,11 @@ export const TARJETAS = [
     dato: ['terminal', '98 ejercicios · 16 retos · 100 tareas de auditoría'],
     demo: 'https://curl-lab-heindall92.vercel.app/',
     en: { name: "Lab curl", chips: ["Web pentesting"], desc: "Learn curl by typing it: you write the command, see the request it sends and which line each piece goes to. Includes challenges for your real curl and audits over the OWASP Top 10.", dato: "98 exercises · 16 challenges · 100 audit tasks" } },
+  { id: 'xss', name: 'XSS Lab', shot: ['xss-lab-inicio-claro.webp', 'xss-lab-inicio-oscuro.webp'], chips: [['Pentesting web', 'acc']], slug: 'heindall92/xss-lab',
+    desc: 'Aprende Cross-Site Scripting por contextos, como lo pide el eWPT: escribes el payload, un asistente te dice qué falta y qué estorba, y cada reto trae su defensa y su prueba de la OWASP WSTG. Todo simulado en una caja de arena sin red.',
+    dato: ['bug', '10 sesiones · 70 ejercicios · 38 retos · 3 auditorías'],
+    demo: 'https://xss-lab-heindall92.vercel.app/',
+    en: { name: "XSS Lab", chips: ["Web pentesting"], desc: "Learn Cross-Site Scripting by context, as the eWPT expects: you write the payload, an assistant shows what is missing or in the way, and each challenge brings its fix and OWASP WSTG test. All simulated in an offline sandbox.", dato: "10 sessions · 70 exercises · 38 challenges · 3 audits" } },
   /* Comunidad */
   { id: 'nexus', name: 'Nexus GRC Lion', shot: ['nexus-lion-panel-claro.webp', 'nexus-lion-panel-oscuro.webp'], chips: [['GRC', 'acc'], ['Colaboración', 'neutro']], slug: 'Himardlg/lion-grc-nexus',
     desc: 'Evalúa varias normas a la vez (ENS, ISO/IEC 27001, NIS2, ISO/IEC 42001 y DORA). Lo dirige y desarrolla Himar De León González; yo colaboro en el diseño, la arquitectura y el catálogo de controles.',
